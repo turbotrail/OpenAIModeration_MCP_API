@@ -1,0 +1,18 @@
+[project]
+name = "mod-openai"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "openai>=2.15.0",
+    "python-dotenv>=1.2.1",
+    "fastapi>=0.115.0",
+    "uvicorn>=0.30.0",
+    "fastmcp>=0.0.1",
+    "fastapi-cache2>=0.2.1",
+    "redis>=5.0.0",
+    "python-jose[cryptography]>=3.3.0",
+    "passlib[bcrypt]>=1.7.4",
+    "python-multipart>=0.0.9",
+]
